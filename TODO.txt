@@ -1,0 +1,53 @@
+Hero Icon
+Collections/Groups of Photos
+Add videos or movie section that either hosts the video or imports a video player
+Joah chooses the font
+Link domain for the website using Joah's GitHub
+
+Joah's Homework:
+Gather more images and ideally organise them by group/collection (then I'll add them and then we can discuss the layout)
+Write a little bit for the about me section, just a short summary of who you are and what services you can provide (Think about if you want to add work experience or your education to it like linked in)
+
+What do you mean by CSS scrolling thing?
+Do you want a white background and black text what is the default?
+
+Decide if you are happy with the burger icon
+Add video and Youtube API
+Make it in a white mode
+Have the collections reroute the user
+Decide if each collection is having it's own image viewer scroller or if there is one for everthing
+Add Joah's image as the Hero
+
+
+
+Agenda:
+Talk about what's new
+Ask Joah questions
+Setup Joah's Github and URL
+Give Joah Homework
+Discuss future impro
+vements and features
+
+Create a Victoria style thing
+
+
+
+NOTES FROM MEETING
+Add resume to the about me section
+Off center Joah Verat text so it's 1/4 from the left
+Navbar is vertical not horizontal ADD COLLECTIONS
+Remove the portfolio thing H1
+Call it Photos not Portfolio
+Scroll is just the group of images that are just in that collection
+Each collection is one main then the scroll
+Ditch the collage
+Fixed side panel/nav bar that stays
+FIXED HEADER
+
+For now, create B and W group then coloured
+
+Future ideas
+Videos and movies
+Music section
+CRUD Functionality to Edit for Joah (That requires a server)
+
